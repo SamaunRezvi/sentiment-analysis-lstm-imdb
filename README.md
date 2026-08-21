@@ -13,6 +13,7 @@
   <img src="https://img.shields.io/badge/TensorFlow-Keras-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow Keras" />
   <img src="https://img.shields.io/badge/Dataset-IMDB-F5C518?style=for-the-badge&logo=imdb&logoColor=black" alt="IMDB dataset" />
   <img src="https://img.shields.io/badge/Notebook-Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter Notebook" />
+  <img src="https://img.shields.io/badge/License-All_Rights_Reserved-E11D48?style=for-the-badge" alt="All Rights Reserved" />
 </p>
 
 <p>
@@ -193,10 +194,20 @@ embeddings_tsne.png    confusion_matrix.png
 
 `Python` · `TensorFlow / Keras` · `NumPy` · `scikit-learn` · `Matplotlib` · `Seaborn` · `Jupyter`
 
+## 📜 License and academic use
+
+**Copyright © 2026 Samaun Rezvi. All rights reserved.**
+
+This repository contains an academic assignment and research work. No part of the notebook, source code, analysis, figures, or documentation may be copied, reproduced, modified, redistributed, published, or submitted—partially or entirely—without prior written permission from the copyright holder.
+
+Viewing this repository for personal reference is permitted. Any academic citation or authorized use must clearly credit **Samaun Rezvi**. See the [LICENSE](LICENSE) file for the complete terms.
+
 ---
 
 <div align="center">
   <sub>Built for learning, comparing, and understanding sequence models—not just reporting one accuracy score.</sub>
+  <br /><br />
+  <sub>© 2026 Samaun Rezvi · All Rights Reserved</sub>
   <br /><br />
   <a href="#-sentiment-analysis-with-lstm">⬆ Back to top</a>
 </div>
