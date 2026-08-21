@@ -1,0 +1,81 @@
+<svg width="1200" height="280" viewBox="0 0 1200 280" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Animated sentiment analysis neural network</title>
+  <desc id="desc">A glowing neural signal travels between negative and positive sentiment nodes.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="280" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#070B1A"/>
+      <stop offset="0.48" stop-color="#15103A"/>
+      <stop offset="1" stop-color="#081B2F"/>
+    </linearGradient>
+    <linearGradient id="line" x1="160" y1="140" x2="1040" y2="140" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F472B6"/>
+      <stop offset="0.5" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <radialGradient id="leftGlow">
+      <stop stop-color="#F472B6" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#F472B6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rightGlow">
+      <stop stop-color="#22D3EE" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softGlow" x="-30%" y="-100%" width="160%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <path id="signalPath" pathLength="1" d="M160 140 C230 140 250 65 320 65 S410 215 480 215 S570 85 640 85 S730 195 800 195 S900 140 1040 140"/>
+  </defs>
+
+  <rect width="1200" height="280" rx="24" fill="url(#bg)"/>
+  <circle cx="95" cy="140" r="125" fill="url(#leftGlow)" opacity=".5">
+    <animate attributeName="opacity" values=".28;.58;.28" dur="3.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1105" cy="140" r="125" fill="url(#rightGlow)" opacity=".5">
+    <animate attributeName="opacity" values=".58;.28;.58" dur="3.2s" repeatCount="indefinite"/>
+  </circle>
+
+  <g opacity=".24" fill="#C4B5FD">
+    <circle cx="245" cy="205" r="2"/><circle cx="370" cy="38" r="2"/><circle cx="520" cy="52" r="1.5"/>
+    <circle cx="687" cy="225" r="2"/><circle cx="864" cy="48" r="1.5"/><circle cx="950" cy="220" r="2"/>
+  </g>
+
+  <use href="#signalPath" stroke="#312E81" stroke-width="9" opacity=".38"/>
+  <use href="#signalPath" stroke="url(#line)" stroke-width="3" filter="url(#softGlow)" stroke-dasharray=".08 .035">
+    <animate attributeName="stroke-dashoffset" from="0" to="-1" dur="5s" repeatCount="indefinite"/>
+  </use>
+
+  <g fill="#0F172A" stroke-width="2">
+    <circle cx="160" cy="140" r="24" stroke="#F472B6"/>
+    <circle cx="320" cy="65" r="13" stroke="#E879F9"/>
+    <circle cx="480" cy="215" r="13" stroke="#C084FC"/>
+    <circle cx="640" cy="85" r="13" stroke="#A78BFA"/>
+    <circle cx="800" cy="195" r="13" stroke="#818CF8"/>
+    <circle cx="1040" cy="140" r="24" stroke="#22D3EE"/>
+  </g>
+
+  <g fill="#fff" filter="url(#glow)">
+    <circle r="5">
+      <animateMotion dur="4.5s" repeatCount="indefinite" rotate="auto"><mpath href="#signalPath"/></animateMotion>
+    </circle>
+    <circle r="3" opacity=".75">
+      <animateMotion dur="4.5s" begin="-1.5s" repeatCount="indefinite" rotate="auto"><mpath href="#signalPath"/></animateMotion>
+    </circle>
+    <circle r="3" opacity=".5">
+      <animateMotion dur="4.5s" begin="-3s" repeatCount="indefinite" rotate="auto"><mpath href="#signalPath"/></animateMotion>
+    </circle>
+  </g>
+
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <text x="160" y="105" fill="#F9A8D4" font-size="14" font-weight="600" letter-spacing="2">NEGATIVE</text>
+    <text x="1040" y="105" fill="#67E8F9" font-size="14" font-weight="600" letter-spacing="2">POSITIVE</text>
+    <text x="600" y="140" fill="#F8FAFC" font-size="26" font-weight="700" letter-spacing="4">SENTIMENT SIGNAL</text>
+    <text x="600" y="169" fill="#A5B4FC" font-size="13" letter-spacing="3">EMBED  •  REMEMBER  •  CLASSIFY</text>
+  </g>
+
+  <rect x=".5" y=".5" width="1199" height="279" rx="23.5" stroke="url(#line)" opacity=".35"/>
+</svg>
