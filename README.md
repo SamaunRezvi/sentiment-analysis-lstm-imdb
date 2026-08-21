@@ -102,8 +102,8 @@ Results below come from the saved notebook run on the held-out **25,000-review t
 ### 1. Get the project
 
 ```bash
-git clone <your-repository-url>
-cd research_code
+git clone https://github.com/SamaunRezvi/sentiment-analysis-lstm-imdb.git
+cd sentiment-analysis-lstm-imdb
 ```
 
 ### 2. Create an environment and install dependencies
