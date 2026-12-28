@@ -2,7 +2,7 @@
 
 <img src="assets/sentiment-wave.svg" width="100%" alt="Animated neural network sentiment wave" />
 
-# 🎬 Sentiment Analysis with LSTM
+# Sentiment Analysis with LSTM
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=8B5CF6&center=true&vCenter=true&width=720&lines=50%2C000+IMDB+reviews+%E2%80%A2+3+neural+models;From+bag-of-words+to+bidirectional+context;Train+%E2%86%92+Compare+%E2%86%92+Visualize+%E2%86%92+Understand" alt="Typing animation describing the project" />
@@ -27,34 +27,34 @@
 
 ---
 
-## ✨ What makes this experiment useful?
+## What makes this experiment useful?
 
 This is more than a single-model demo. It builds three classifiers on the same balanced test set, checks the preprocessing pipeline, compares four evaluation metrics, visualizes learned embeddings, and inspects confident mistakes.
 
-| | Experiment highlight |
-|:--:|:--|
-| 🧪 | **Fair comparison** — MLP, LSTM, and BiLSTM share the same 25K/25K IMDB split |
-| ✅ | **Built-in validation** — assertions catch padding, shape, index, and output errors |
-| 📊 | **Full evaluation** — accuracy, precision, recall, F1, report, and confusion matrix |
-| 🧭 | **Embedding exploration** — PCA and t-SNE projections of learned word vectors |
-| 🔍 | **Failure analysis** — surfaces false positives and false negatives by confidence |
-| 🎲 | **Reproducible runs** — NumPy and TensorFlow use a fixed seed of `42` |
+| Experiment highlight |
+|:--|
+| **Fair comparison**: MLP, LSTM, and BiLSTM share the same 25K/25K IMDB split |
+| **Built-in validation**: assertions catch padding, shape, index, and output errors |
+| **Full evaluation**: accuracy, precision, recall, F1, report, and confusion matrix |
+| **Embedding exploration**: PCA and t-SNE projections of learned word vectors |
+| **Failure analysis**: surfaces false positives and false negatives by confidence |
+| **Reproducible runs**: NumPy and TensorFlow use a fixed seed of `42` |
 
-## 🧠 Experiment pipeline
+## Experiment pipeline
 
 ```mermaid
 flowchart LR
-    A["🎞️ 50K IMDB Reviews"] --> B["🔢 Top 10K Tokens"]
+    A["50K IMDB Reviews"] --> B["Top 10K Tokens"]
     B --> C1["Multi-hot Vectors"]
     B --> C2["200-token Sequences"]
     C1 --> D1["MLP Baseline"]
     C2 --> D2["64-unit LSTM"]
     C2 --> D3["64-unit BiLSTM"]
-    D1 --> E["📊 Evaluation"]
+    D1 --> E["Evaluation"]
     D2 --> E
     D3 --> E
-    E --> F["🔍 Error Analysis"]
-    E --> G["🗺️ PCA + t-SNE"]
+    E --> F["Error Analysis"]
+    E --> G["PCA + t-SNE"]
 
     classDef data fill:#172554,stroke:#60a5fa,color:#fff;
     classDef model fill:#3b0764,stroke:#c084fc,color:#fff;
@@ -64,20 +64,20 @@ flowchart LR
     class E,F,G result;
 ```
 
-## 🏆 Results
+## Results
 
 Results below come from the saved notebook run on the held-out **25,000-review test set**.
 
 | Model | Accuracy | Precision | Recall | F1 |
 |:--|--:|--:|--:|--:|
-| **🥇 Baseline MLP (BoW)** | **88.36%** | **89.82%** | 86.54% | **88.15%** |
-| 🥈 Bidirectional LSTM | 84.76% | 83.50% | **86.66%** | 85.05% |
-| 🥉 Unidirectional LSTM | 83.41% | 83.13% | 83.83% | 83.48% |
+| **Baseline MLP (BoW)** | **88.36%** | **89.82%** | 86.54% | **88.15%** |
+| Bidirectional LSTM | 84.76% | 83.50% | **86.66%** | 85.05% |
+| Unidirectional LSTM | 83.41% | 83.13% | 83.83% | 83.48% |
 
 > [!NOTE]
 > The simpler BoW baseline wins this run. Frequent sentiment-bearing words are highly predictive in IMDB reviews, while the recurrent models are more expensive and more sensitive to training choices. The BiLSTM still improves over the one-way LSTM and achieves the best positive-class recall.
 
-## 🏗️ Model designs
+## Model designs
 
 <table>
   <tr>
@@ -97,7 +97,7 @@ Results below come from the saved notebook run on the held-out **25,000-review t
   </tr>
 </table>
 
-## 🚀 Quick start
+## Quick start
 
 ### 1. Get the project
 
@@ -145,7 +145,7 @@ Run all cells from top to bottom. The IMDB dataset downloads automatically on th
 > [!TIP]
 > For much faster LSTM training, upload the notebook to Google Colab and select **Runtime → Change runtime type → T4 GPU**.
 
-## 📓 Notebook roadmap
+## Notebook roadmap
 
 ```text
 01  Load and inspect the IMDB dataset
@@ -167,7 +167,7 @@ model_comparison.png   embeddings_pca.png
 embeddings_tsne.png    confusion_matrix.png
 ```
 
-## 🔬 Key configuration
+## Key configuration
 
 | Setting | Value |
 |:--|:--|
@@ -182,7 +182,7 @@ embeddings_tsne.png    confusion_matrix.png
 | Loss | Binary cross-entropy |
 | Random seed | 42 |
 
-## 🧩 What the models struggle with
+## What the models struggle with
 
 - Sarcasm and irony where positive words express a negative opinion
 - Mixed reviews that praise one aspect while criticizing another
@@ -190,24 +190,24 @@ embeddings_tsne.png    confusion_matrix.png
 - Reviews whose decisive context appears after the 200-token cutoff
 - Rare words mapped outside the 10,000-token vocabulary
 
-## 🛠️ Tech stack
+## Tech stack
 
 `Python` · `TensorFlow / Keras` · `NumPy` · `scikit-learn` · `Matplotlib` · `Seaborn` · `Jupyter`
 
-## 📜 License and academic use
+## License and academic use
 
 **Copyright © 2026 Samaun Rezvi. All rights reserved.**
 
-This repository contains an academic assignment and research work. No part of the notebook, source code, analysis, figures, or documentation may be copied, reproduced, modified, redistributed, published, or submitted—partially or entirely—without prior written permission from the copyright holder.
+This repository contains an academic assignment and research work. No part of the notebook, source code, analysis, figures, or documentation may be copied, reproduced, modified, redistributed, published, or submitted, partially or entirely, without prior written permission from the copyright holder.
 
 Viewing this repository for personal reference is permitted. Any academic citation or authorized use must clearly credit **Samaun Rezvi**. See the [LICENSE](LICENSE) file for the complete terms.
 
 ---
 
 <div align="center">
-  <sub>Built for learning, comparing, and understanding sequence models—not just reporting one accuracy score.</sub>
+  <sub>Built for learning, comparing, and understanding sequence models, not just reporting one accuracy score.</sub>
   <br /><br />
   <sub>© 2026 Samaun Rezvi · All Rights Reserved</sub>
   <br /><br />
-  <a href="#-sentiment-analysis-with-lstm">⬆ Back to top</a>
+  <a href="#sentiment-analysis-with-lstm">⬆ Back to top</a>
 </div>
